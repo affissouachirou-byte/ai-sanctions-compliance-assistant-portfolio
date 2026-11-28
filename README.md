@@ -1,5 +1,16 @@
 # AI Sanctions Compliance Assistant
+## Public Demonstration
 
+[![Explore Public Demo](https://img.shields.io/badge/Explore-Public_Demo-0078D4?style=for-the-badge)](https://affissouachirou-byte.github.io/ai-sanctions-compliance-assistant-portfolio/)
+
+Explore two synthetic sanctions investigations covering:
+
+- Ownership and regulatory evidence analysis.
+- Screening candidate comparison and identity ambiguity.
+- Evidence traceability and simulated AI-assisted research.
+- Human oversight and regulatory safeguards.
+
+The public demonstration presents precomputed, locally verified investigation replays. It does not execute live AI inference or make autonomous sanctions decisions.
 **A synthetic, human-supervised sanctions investigation and regulatory-research prototype.**
 
 The project explores how screening-alert context, identity evidence, illustrative ownership calculations, dated regulatory sources, AI-assisted research and analyst review can be presented in one traceable investigation workflow.
