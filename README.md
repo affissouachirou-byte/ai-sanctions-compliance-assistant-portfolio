@@ -15,7 +15,7 @@ The public demonstration presents precomputed, locally verified investigation re
 
 The project explores how screening-alert context, identity evidence, illustrative ownership calculations, dated regulatory sources, AI-assisted research and analyst review can be presented in one traceable investigation workflow.
 
-> **Project status — completed demonstration prototype.** Not a production screening solution, a validated legal-advice system or a transaction-clearance tool. All scenarios described here are fictional.
+> **Project status — completed portfolio demonstration.** This public repository contains documentation and precomputed synthetic case replays; it does not contain the executable application or test suite. The underlying prototype is not a production screening solution, validated legal-advice system or transaction-clearance tool. All published scenarios are fictional.
 
 ## The problem
 
@@ -45,7 +45,7 @@ See [architecture and trust boundaries](docs/ARCHITECTURE.md) and [synthetic cas
 
 ## Validation evidence and important limits
 
-**Reported by the project's Codex test run:** 984/984 automated pytest tests passed, with 0 failures, at commit `00dfb9e904ac08b4a07f77ab5b5430a0ecf3e659`. This is a technical regression result, **not** certification of legal accuracy or production readiness. The final documentation package did not independently rerun this suite.
+**Private development validation record:** 984/984 automated pytest tests passed, with 0 failures, at commit `00dfb9e904ac08b4a07f77ab5b5430a0ecf3e659`. This is a technical regression result, **not** certification of legal accuracy or production readiness. The final documentation package did not independently rerun this suite.
 
 Reconciled regulatory acceptance: **2 PASS, 6 PARTIAL, 1 NOT TESTED** across nine synthetic scenarios. The two passes concern advisory reporting safeguards; jurisdiction-specific legal outcomes remain unverified. Two propositions in an original live AI draft were materially unsupported by the passages cited, and the review/reporting controls kept them out of verified current-law findings.
 
